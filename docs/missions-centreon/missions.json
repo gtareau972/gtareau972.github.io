@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "profile": {
     "tjmTarget": 500,
     "zones": ["Île-de-France", "Full remote France", "Autres régions", "Luxembourg", "International"],
@@ -35,7 +35,7 @@
       "id": "hays", "t": "DevOps / Expert Centreon", "co": "HAYS France (cabinet)",
       "loc": "Lille", "tt": "Non précisé", "tjm": "Non communiqué", "tmax": 0, "dur": "1 an",
       "pub": "2026-11-24", "added": "2026-11-25", "ver": false, "role": "expert", "techPts": 32, "clientPts": 2.5,
-      "url": "https://www.free-work.com/fr/tech-it", "src": "Free-Work (page d'accueil)",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/ingenieur-devops-cloud/devops-expert-centreon", "src": "Free-Work",
       "stack": "Centreon, administration Linux, DevOps, templatisation, industrialisation",
       "pros": ["MCO, design, templatisation et évolution de Centreon", "Plateforme d'observabilité à grande échelle", "Annonce récente"],
       "gaps": ["Volet DevOps à préciser", "Page détaillée non consultée : à vérifier"],
@@ -119,6 +119,17 @@
       "gaps": ["Profil junior/2–5 ans : sous-dimensionné pour vous", "TJM max 400 €/j, sous votre cible de 500 €/j", "Centreon décommissionné au profit de Zabbix ; Ansible et ServiceNow appréciés"],
       "qs": ["Ouverture à un profil senior et à un TJM plus élevé ?", "Volume d'hôtes à migrer et calendrier des vagues ?", "Rôle de l'expert plateforme qui encadre ?"],
       "pitch": "Expert supervision, j'ai mis en place la haute disponibilité Centreon/Zabbix chez Docaposte et migré Shinken vers Centreon chez GRDF. Je peux sécuriser des vagues de migration Nagios/Centreon vers Zabbix sans régression."
+    },
+    {
+      "id": "andema-chambery", "t": "Administrateur monitoring (Zabbix)", "co": "ANDEMA (ESN)",
+      "loc": "Chambéry", "tt": "Partiel (1 j/sem.)", "tjm": "350–400 €/j", "tmax": 400, "dur": "1 an renouvelable",
+      "pub": "2026-11-29", "added": "2026-12-07", "ver": true, "role": "admin", "techPts": 30, "clientPts": 2.5,
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/administrateur-de-base-de-donnee-oracle-sybase/administrateur-monitoring-zabbix", "src": "Free-Work",
+      "stack": "Zabbix (déploiement massif, templates, découverte automatique, triggers, proxies), migration depuis Nagios et Centreon, Linux, Windows, Bash/PowerShell/Python ; Nagios/Centreon/Canopsis un plus ; Ansible, bases de données, ServiceNow, ITIL appréciés ; anglais technique",
+      "pros": ["Zabbix, Nagios et Centreon présents sur votre CV", "Mission d'un an renouvelable, démarrage ASAP"],
+      "gaps": ["Profil junior (moins de 2 ans) : sous-dimensionné pour vous", "TJM max 400 €/j, sous votre cible de 500 €/j", "Centreon décommissionné au profit de Zabbix ; Ansible et ServiceNow appréciés", "Probablement la même mission que celle relayée par HAYS à Chambéry"],
+      "qs": ["S'agit-il du même client final que l'annonce HAYS à Chambéry ?", "Ouverture à un profil senior et à un TJM plus élevé ?", "Volume d'hôtes à migrer et calendrier ?"],
+      "pitch": "Expert supervision, j'ai mis en place la haute disponibilité Centreon/Zabbix chez Docaposte et migré Shinken vers Centreon chez GRDF. Je peux sécuriser la migration Nagios/Centreon vers Zabbix sans perte de couverture."
     }
   ],
   "platforms": [
