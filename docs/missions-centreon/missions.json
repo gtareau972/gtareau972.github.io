@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "profile": {
     "tjmTarget": 500,
     "zones": ["Île-de-France", "Full remote France", "Autres régions", "Luxembourg", "International"],
@@ -130,6 +130,29 @@
       "gaps": ["Profil junior (moins de 2 ans) : sous-dimensionné pour vous", "TJM max 400 €/j, sous votre cible de 500 €/j", "Centreon décommissionné au profit de Zabbix ; Ansible et ServiceNow appréciés", "Probablement la même mission que celle relayée par HAYS à Chambéry"],
       "qs": ["S'agit-il du même client final que l'annonce HAYS à Chambéry ?", "Ouverture à un profil senior et à un TJM plus élevé ?", "Volume d'hôtes à migrer et calendrier ?"],
       "pitch": "Expert supervision, j'ai mis en place la haute disponibilité Centreon/Zabbix chez Docaposte et migré Shinken vers Centreon chez GRDF. Je peux sécuriser la migration Nagios/Centreon vers Zabbix sans perte de couverture."
+    },
+    {
+      "id": "karma-bourget", "t": "Administrateur monitoring Zabbix & Canopsis", "co": "Karma Partners (cabinet)",
+      "loc": "Le Bourget-du-Lac (Savoie)", "tt": "Partiel", "tjm": "250–350 €/j", "tmax": 350, "dur": "6 mois renouvelable",
+      "pub": "2026-12-07", "added": "2026-12-14", "ver": true, "role": "admin", "techPts": 30, "clientPts": 2.5,
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/administrateur-de-base-de-donnee-oracle-sybase/administrateur-monitoring-zabbix-canopsis-hf-1", "src": "Free-Work",
+      "stack": "Zabbix (idéalement), Canopsis, Linux, Windows, scripting ; Ansible, ServiceNow et ITIL en plus ; anglais technique ; groupe GEODIS (entité ISSC) cité",
+      "pros": ["Zabbix, Linux/Windows, scripting et ITIL présents sur votre CV", "Groupe client nommé (GEODIS), mission renouvelable"],
+      "gaps": ["TJM max 350 €/j, très en dessous de votre cible de 500 €/j", "Profil administrateur 2-5 ans : sous-dimensionné pour vous", "Canopsis, Ansible et ServiceNow non couverts", "Semble être la même mission que celles relayées par HAYS et ANDEMA autour de Chambéry"],
+      "qs": ["Est-ce le même projet que les annonces HAYS et ANDEMA à Chambéry ?", "Ouverture à un profil senior/expert et à un TJM plus élevé ?", "Périmètre exact : migration depuis Centreon/Nagios vers Zabbix ?"],
+      "pitch": "Expert supervision, j'ai mis en place la haute disponibilité Centreon/Zabbix chez Docaposte et migré Shinken vers Centreon chez GRDF. Je peux apporter une vision d'architecte sur le socle Zabbix et la reprise de l'existant."
+    },
+    {
+      "id": "odh-integrateur", "t": "Intégrateur technique", "co": "ODHCOM – Freelancerepublik (cabinet)",
+      "loc": "Saint-Denis", "tt": "Partiel (jusqu'à 10 j/mois)", "tjm": "Non communiqué", "tmax": 0, "dur": "36 mois",
+      "pub": "2026-12-10", "added": "2026-12-14", "ver": true, "role": "integrateur", "techPts": 12, "clientPts": 2.5,
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/architecte-technique/integrateur-technique-f-h-6", "src": "Free-Work",
+      "stack": "Apache, Tomcat (expertise), WebMethods, WebLogic, API Management, Appian, Centreon, Linux, Shell ; Oracle, Ansible, Windows Server (notions) ; pratique Kubernetes ; outil d'IA générative ; horaires décalés et astreintes",
+      "pros": ["Centreon, Linux et Shell exigés : cœur de votre expertise", "Mission longue (36 mois)"],
+      "gaps": ["Rôle d'intégrateur middleware, hors rôles ciblés", "Apache/Tomcat, WebMethods, WebLogic, Appian non couverts", "Kubernetes et Ansible non couverts", "Réservé aux micro-entrepreneurs, TPE (moins de 10 salariés) ou retraités ; TJM non communiqué"],
+      "qs": ["Quelle part du poste porte réellement sur Centreon ?", "TJM proposé ?", "Votre structure juridique est-elle éligible ?"],
+      "pitch": "Expert Centreon depuis plus de 10 ans, j'ai migré Shinken vers Centreon chez GRDF et mis en place la haute disponibilité Centreon/Zabbix chez Docaposte. Je peux fiabiliser la supervision des middlewares intégrés.",
+      "block": "Expertise Apache/Tomcat et middlewares (WebMethods, WebLogic) plus pratique Kubernetes exigées : non couvertes par le profil"
     }
   ],
   "platforms": [
