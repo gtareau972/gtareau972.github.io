@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-28",
   "profile": {
     "tjmTarget": 500,
     "zones": ["Île-de-France", "Full remote France", "Autres régions", "Luxembourg", "International"],
@@ -56,7 +56,7 @@
     {
       "id": "naxo", "t": "Product Owner RUN Supervision & Ordonnancement", "co": "Naxo (cabinet)",
       "loc": "Île-de-France", "tt": "Hybride", "tjm": "560 €/j", "tmax": 560, "dur": "Longue durée",
-      "pub": "2026-11-20", "added": "2026-11-25", "ver": true, "role": "po", "techPts": 20, "clientPts": 2.5,
+      "pub": "2026-11-20", "added": "2026-11-25", "ver": true, "expired": true, "role": "po", "techPts": 20, "clientPts": 2.5,
       "url": "https://www.collective.work/jobs/fr/product-owner-run-supervision-and-ordonnancement-it-5cbq", "src": "Collective.work",
       "stack": "IBM Workload Scheduler, Dynatrace, Grafana, Centreon, Logstash, Canopsis, Jira, ServiceNow, ITIL, SAFe",
       "pros": ["ITIL, Jira, référentiel de supervision, pilotage", "TJM au-dessus de votre cible"],
@@ -153,6 +153,41 @@
       "qs": ["Quelle part du poste porte réellement sur Centreon ?", "TJM proposé ?", "Votre structure juridique est-elle éligible ?"],
       "pitch": "Expert Centreon depuis plus de 10 ans, j'ai migré Shinken vers Centreon chez GRDF et mis en place la haute disponibilité Centreon/Zabbix chez Docaposte. Je peux fiabiliser la supervision des middlewares intégrés.",
       "block": "Expertise Apache/Tomcat et middlewares (WebMethods, WebLogic) plus pratique Kubernetes exigées : non couvertes par le profil"
+    },
+    {
+      "id": "hays-montpellier", "t": "Ingénieur supervision", "co": "HAYS France (cabinet)",
+      "loc": "Montpellier", "tt": "Non communiqué", "tjm": "Selon profil", "tmax": 0, "dur": "12 mois",
+      "pub": "2026-12-21", "added": "2026-12-28", "ver": true, "role": "expert", "techPts": 26, "clientPts": 2.5,
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/ingenieur-apres-vente/ingenieur-supervision-h-f-3", "src": "Free-Work",
+      "stack": "Centreon (administration, sondes, métriques, alertes), Canopsis, Elastic Synthetic Monitoring, Elastic Stack (Elasticsearch, Kibana), Linux, Python/Bash, réseau (TCP/IP, DNS, HTTP, SNMP), gestion d'incidents ; client du secteur assurance ; freelance ou portage ; démarrage début 2027",
+      "pros": ["Administration Centreon, montées de version et conception d'architectures de supervision : cœur de votre expertise", "Scripting Python/Bash, SNMP et automatisation via API couverts", "Mission de 12 mois"],
+      "gaps": ["Canopsis, Elastic Synthetic Monitoring et Elastic Stack non couverts", "Annonce affichant moins de 2 ans d'expérience : budget probablement junior, TJM non communiqué", "Télétravail non précisé"],
+      "qs": ["Quel TJM est prévu pour un profil senior de plus de 10 ans ?", "Quelle volumétrie Centreon et quelle version ?", "Quelle part du temps sur Canopsis et Elastic Synthetic Monitoring ?", "Quelle politique de télétravail ?"],
+      "pitch": "Expert Centreon depuis plus de 10 ans, j'ai migré Shinken vers Centreon chez GRDF et mis en place la haute disponibilité Centreon/Zabbix chez Docaposte. J'ai aussi conduit la migration Centreon Cloud de 5 000 hôtes chez Eiffage."
+    },
+    {
+      "id": "isupplier-sdenis", "t": "[SCH] Ingénieur supervision - 2204", "co": "ISUPPLIER (plateforme / portage)",
+      "loc": "Saint-Denis", "tt": "Partiel selon l'en-tête ; « entièrement à distance » selon le descriptif", "tjm": "400-550 €/j", "tmax": 550, "dur": "10 mois",
+      "pub": "2026-12-23", "added": "2026-12-28", "ver": true, "role": "expert", "techPts": 12, "clientPts": 2.5,
+      "block": "Maîtrise de Datadog, Dynatrace, Splunk et Grafana exigée : non couverte par le profil",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/ingenieur-apres-vente/ingenieur-supervision-2204", "src": "Free-Work",
+      "stack": "Zabbix, Datadog, Dynatrace, Splunk, Grafana (maîtrise) ; Centreon, Nagios, Real User Monitoring (complémentaires) ; Python, Terraform, API ; Ansible, Jenkins ; ServiceNow ; outil interne OUDJAT (Java)",
+      "pros": ["Zabbix, Centreon et Nagios couverts", "Développement de sondes et scripts Python couvert", "TJM jusqu'à 550 €/j, au-dessus de votre cible"],
+      "gaps": ["Datadog, Dynatrace, Splunk et Grafana exigés en maîtrise : non couverts", "Terraform, Ansible, Jenkins et ServiceNow non couverts", "Centreon seulement complémentaire"],
+      "qs": ["La mission est-elle en full remote ou en télétravail partiel ?", "Quels outils sont réellement prioritaires parmi Zabbix, Datadog, Dynatrace, Splunk et Grafana ?", "Qui est le client final ?"],
+      "pitch": "Architecte supervision depuis plus de 10 ans, j'ai mis en place la haute disponibilité Centreon/Zabbix chez Docaposte et migré Shinken vers Centreon chez GRDF. J'ai aussi conduit la migration Centreon Cloud de 5 000 hôtes chez Eiffage."
+    },
+    {
+      "id": "storm-hypervision", "t": "Expert Supervision & Hypervision", "co": "STORM GROUP (ESN)",
+      "loc": "Paris 2e", "tt": "Partiel (présentiel chez le client en Île-de-France)", "tjm": "500-550 €/j (annonce aussi en CDI 45-55 k€/an)", "tmax": 550, "dur": "1 mois (selon l'annonce)",
+      "pub": "2026-12-21", "added": "2026-12-28", "ver": true, "role": "expert", "techPts": 18, "clientPts": 2.5,
+      "block": "Expertise impérative d'une plateforme d'hypervision / event management (BMC TrueSight, Netcool, ServiceNow ITOM, Splunk ITSI) : non couverte par le profil",
+      "url": "https://www.free-work.com/fr/tech-it/job-mission/expert-seo-consultant-referencement/expert-supervision-hypervision-h-f", "src": "Free-Work",
+      "stack": "Event management / hypervision (BMC TrueSight/BPPM/Patrol/BEM, IBM Netcool, ServiceNow ITOM, Splunk ITSI ou équivalent) ; Zabbix, Centreon, Dynatrace, Nagios, Prometheus/Grafana, ELK ; Linux, Windows, Unix/AIX ; Ansible, GitLab CI/Jenkins, Python/Shell ; astreintes ; grand groupe bancaire",
+      "pros": ["Remplacement de la solution d'event management avec POC : proche de votre expérience de migrations (Shinken → Centreon, Centreon Cloud)", "Centreon, Zabbix, Nagios, Linux, Windows et scripting couverts", "TJM jusqu'à 550 €/j, contexte bancaire proche de votre référence BNP Paribas"],
+      "gaps": ["Expertise d'une plateforme d'hypervision (BMC TrueSight, Netcool, ServiceNow ITOM, Splunk ITSI) exigée en impératif : non couverte", "Ansible et GitLab CI/Jenkins non couverts", "Durée annoncée d'1 mois et annonce mixte CDI/freelance : à clarifier ; astreintes"],
+      "qs": ["Centreon BAM est-il accepté comme « équivalent » d'outil d'event management ?", "Quelle est la durée réelle de la mission ?", "Le poste est-il ouvert aux freelances ou seulement en CDI ?", "Quelles solutions sont en lice dans le POC ?"],
+      "pitch": "Architecte supervision depuis plus de 10 ans, j'ai refondu MAP, MBI et BAM chez Dior et migré Shinken vers Centreon chez GRDF. J'interviens aussi en contexte bancaire (BNP Paribas)."
     }
   ],
   "platforms": [
